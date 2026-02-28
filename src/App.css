@@ -1,0 +1,68 @@
+/* Page background */
+body {
+  background-color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Todo Container */
+.todo-item {
+  width: 60%;
+  margin: 15px auto;
+  padding: 12px 18px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Task text */
+.todo-text {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Button wrapper */
+.todo-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  /* 🔥 Proper space between Complete & Delete */
+}
+
+/* Complete button */
+.complete-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.complete-btn:hover {
+  background-color: #43a047;
+}
+
+/* Delete button */
+.delete-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  background-color: #f44336;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background-color: #d32f2f;
+}

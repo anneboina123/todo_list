@@ -1,0 +1,160 @@
+{
+  "users": [
+    {
+      "id": "871e",
+      "username": "",
+      "email": "",
+      "password": ""
+    },
+    {
+      "id": "f848",
+      "username": "Sravani",
+      "email": "Sravani@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "51ec",
+      "username": "chaithu",
+      "email": "chaithu@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "b1b0",
+      "username": "krishna",
+      "email": "krishna@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "a883",
+      "username": "Sravs",
+      "email": "Sravs@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "3dc4",
+      "username": "Swapna",
+      "email": "Swapna@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "948b",
+      "username": "prathu",
+      "email": "prathu@gmail.com",
+      "password": "12345"
+    },
+    {
+      "id": "55ba",
+      "username": "sai",
+      "email": "sai@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "86d6",
+      "username": "Gayitri",
+      "email": "Gayitri@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "54ac",
+      "username": "gatitri",
+      "email": "gatiri@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "83d1",
+      "username": "teju",
+      "email": "teju@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "bad1",
+      "username": "liki",
+      "email": "liki@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "b68d",
+      "username": "prathu",
+      "email": "prathu@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": "4512",
+      "username": "navya",
+      "email": "navya@gmail.com",
+      "password": "12345"
+    }
+  ],
+  "todos": [
+    {
+      "id": "72f3",
+      "task": "learn react",
+      "isCompleted": false,
+      "date": "2/25/2026, 7:00:45 PM",
+      "user_id": "a883"
+    },
+    {
+      "id": "7028",
+      "task": "learn css",
+      "isCompleted": true,
+      "date": "2/25/2026, 7:09:27 PM",
+      "user_id": "3dc4"
+    },
+    {
+      "id": "852f",
+      "task": "learn react",
+      "isCompleted": true,
+      "date": "2/25/2026, 7:09:53 PM",
+      "user_id": "3dc4"
+    },
+    {
+      "id": "cd9d",
+      "task": "learn javascript",
+      "isCompleted": false,
+      "date": "2/26/2026, 10:30:56 AM",
+      "user_id": "3dc4"
+    },
+    {
+      "id": "668f",
+      "task": " learning java",
+      "isCompleted": true,
+      "date": "2/27/2026, 12:13:29 AM",
+      "user_id": "55ba"
+    },
+    {
+      "id": "2ed7",
+      "task": "Learn fullstack",
+      "isCompleted": true,
+      "date": "2/27/2026, 6:47:25 PM",
+      "user_id": "86d6"
+    },
+    {
+      "id": "4514",
+      "task": "learn html",
+      "isCompleted": true,
+      "date": "2/27/2026, 6:58:47 PM",
+      "user_id": "83d1"
+    },
+    {
+      "id": "b6ed",
+      "task": "learn python",
+      "isCompleted": false,
+      "date": "2/27/2026, 7:09:11 PM",
+      "user_id": "948b"
+    },
+    {
+      "id": "68e5",
+      "task": "learn java fullstack",
+      "isCompleted": true,
+      "date": "2/27/2026, 7:11:10 PM",
+      "user_id": "4512"
+    },
+    {
+      "id": "4a0e",
+      "task": "learn html",
+      "isCompleted": false,
+      "date": "2/27/2026, 7:11:20 PM",
+      "user_id": "4512"
+    }
+  ]
+}

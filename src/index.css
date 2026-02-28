@@ -1,0 +1,224 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    background: #111827;
+    padding: 18px 40px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+nav button {
+    margin-left: auto;
+    background: #ef4444;
+    border: none;
+    padding: 8px 18px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: #dc2626;
+    transform: scale(1.05);
+}
+
+/* ================= FORM (LOGIN / REGISTER) ================= */
+form {
+    width: 380px;
+    margin: 90px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+form h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+form input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 8px rgba(102, 126, 234, 0.4);
+}
+
+form button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #5a67d8;
+    transform: scale(1.03);
+}
+
+/* ================= ADD TODO SECTION ================= */
+.todo-input-section {
+    width: 550px;
+    margin: 50px auto 20px;
+    display: flex;
+    gap: 12px;
+}
+
+.todo-input-section input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+}
+
+.todo-input-section button {
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #10b981;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.todo-input-section button:hover {
+    background: #059669;
+    transform: scale(1.05);
+}
+
+/* ================= HEADINGS ================= */
+h2 {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+/* ================= TODO CARD ================= */
+.todo-item {
+    width: 550px;
+    margin: 15px auto;
+    background: white;
+    padding: 18px 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.todo-item:hover {
+    transform: translateY(-5px);
+}
+
+.todo-text {
+    font-size: 16px;
+    font-weight: 500;
+    color: #111827;
+}
+
+.todo-actions {
+    display: flex;
+    gap: 12px;
+}
+
+/* ================= BUTTONS ================= */
+.complete-btn {
+    background: #3b82f6;
+    border: none;
+    padding: 7px 14px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.complete-btn:hover {
+    background: #2563eb;
+}
+
+.delete-btn {
+    background: #ef4444;
+    border: none;
+    padding: 7px 14px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}
+
+/* ================= SINGLE TODO PAGE ================= */
+.todo-details {
+    width: 500px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.todo-details p {
+    margin-top: 15px;
+    font-size: 15px;
+    color: #374151;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+
+    form,
+    .todo-input-section,
+    .todo-item,
+    .todo-details {
+        width: 90%;
+    }
+}
